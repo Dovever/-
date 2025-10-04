@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="260" viewBox="0 0 320 260">
+  <!-- 渐变背景 -->
+  <defs>
+    <linearGradient id="bg-gradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#F0F0FF" stop-opacity="0.95"/>
+    </linearGradient>
+    
+    <!-- 装饰图案 -->
+    <pattern id="dots-pattern" x="0" y="0" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="1.5" fill="#C8C8DC" opacity="0.4"/>
+    </pattern>
+    
+    <!-- 顶部装饰线渐变 -->
+    <linearGradient id="line-gradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2980B9" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#2980B9" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#2980B9" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- 主背景 -->
+  <rect width="320" height="260" rx="15" ry="15" fill="url(#bg-gradient)"/>
+  
+  <!-- 装饰图案覆盖 -->
+  <rect width="320" height="260" rx="15" ry="15" fill="url(#dots-pattern)" opacity="0.5"/>
+  
+  <!-- 顶部装饰线 -->
+  <line x1="20" y1="15" x2="300" y2="15" stroke="url(#line-gradient)" stroke-width="2"/>
+  
+  <!-- 底部装饰点 -->
+  <g>
+    <circle cx="32" cy="240" r="3" fill="#C8C8DC" opacity="0.4"/>
+    <circle cx="64" cy="240" r="3" fill="#C8C8DC" opacity="0.4"/>
+    <circle cx="96" cy="240" r="3" fill="#C8C8DC" opacity="0.4"/>
+    <circle cx="128" cy="240" r="3" fill="#C8C8DC" opacity="0.4"/>
+    <circle cx="160" cy="240" r="3" fill="#C8C8DC" opacity="0.4"/>
+    <circle cx="192" cy="240" r="3" fill="#C8C8DC" opacity="0.4"/>
+    <circle cx="224" cy="240" r="3" fill="#C8C8DC" opacity="0.4"/>
+    <circle cx="256" cy="240" r="3" fill="#C8C8DC" opacity="0.4"/>
+    <circle cx="288" cy="240" r="3" fill="#C8C8DC" opacity="0.4"/>
+  </g>
+</svg>
